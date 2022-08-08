@@ -8,6 +8,11 @@ Adds ridiculously unique(?) mid-endgame content with ridiculous recipes.
 # Notes
 * You can hold "Left Alt" in-game to see more about the item (if it has any additional descriptions)
 
+# Mod Content
+* [Items](https://github.com/dainekoichi/DNIOddsNEnds/wiki/Items)
+* [Weapons](https://github.com/dainekoichi/DNIOddsNEnds/wiki/Weapons)
+* [Accessories](https://github.com/dainekoichi/DNIOddsNEnds/wiki/Accessories)
+
 # Known Issues
 * The Horologist's Tome's right click function infinitely pierces quickly. Still trying to work my way around it.
 
