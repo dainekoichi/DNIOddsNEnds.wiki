@@ -12,5 +12,5 @@ Adds ridiculously unique(?) mid-endgame content with ridiculous recipes.
 * The Horologist's Tome's right click function infinitely pierces quickly. Still trying to work my way around it.
 
 # Credits/Special Thanks
-[Logodum](https://forums.terraria.org/index.php?members/logodum.14180/) for several sprites
-[PADS](https://www.facebook.com/pixelandartdeliveryservice/), my personal friend, for the Goddess' Tear and Hourglasses sprites
+* [Logodum](https://forums.terraria.org/index.php?members/logodum.14180/) for several sprites
+* [PADS](https://www.facebook.com/pixelandartdeliveryservice/), my personal friend, for the Goddess' Tear and Hourglasses sprites
