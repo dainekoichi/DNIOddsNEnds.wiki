@@ -2,7 +2,7 @@
 Adds ridiculously unique(?) mid-endgame content with ridiculous recipes.
 
 # Mod Information
-* Current Version 2.0
+* Current version: v2.0
 * [Changelog](https://github.com/dainekoichi/DNIWpnUpgr/wiki/Changelog)
 
 # Notes
